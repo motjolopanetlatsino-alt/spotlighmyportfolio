@@ -1,0 +1,2233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Motlatsi Motjolopane | Web Developer & Digital Solutions Creator</title>
+
+<meta name="description" content="Explore the portfolio of Motlatsi Motjolopane, a web developer and digital solutions creator based in Lesotho. Discover websites, eCommerce platforms, entertainment applications, healthcare platforms and business solutions.">
+
+<meta name="keywords" content="Motlatsi Motjolopane, Spotlight Khanare, Lesotho web developer, web design, web development, eCommerce, online shopping, real estate websites, pharmacy platforms, movie streaming, digital solutions">
+
+<meta name="author" content="Motlatsi Motjolopane">
+<meta name="creator" content="SPOTLIGHT (KHANARE)">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080e20">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Motlatsi Motjolopane | Web Developer Portfolio">
+<meta property="og:description" content="Discover websites, eCommerce platforms, applications and innovative digital projects created by Motlatsi Motjolopane.">
+<meta property="og:image" content="assets/IMG-20261021-WA0017.webp">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Motlatsi Motjolopane | Portfolio">
+<meta name="twitter:description" content="Web development, eCommerce platforms and digital solutions.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+:root {
+    --accent:#a78bfa;
+    --purple:#7653d6;
+    --background:#080e20;
+    --panel:#111a30;
+    --muted:#aab4cc;
+    --border:rgba(255,255,255,.09);
+}
+
+* {
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
+body {
+    margin:0;
+    font-family:"Inter",sans-serif;
+    background:var(--background);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+img {
+    max-width:100%;
+}
+
+a {
+    transition:.25s ease;
+}
+
+.panel {
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:24px;
+    scroll-margin-top:100px;
+}
+
+.btn-purple {
+    background:var(--purple);
+    color:#fff;
+    border:1px solid var(--purple);
+    border-radius:10px;
+    padding:12px 20px;
+    font-size:12px;
+    font-weight:800;
+}
+
+.btn-purple:hover {
+    background:#8b6be8;
+    border-color:#8b6be8;
+    color:#fff;
+    transform:translateY(-2px);
+}
+
+.btn-outline-light {
+    border-radius:10px;
+    font-size:12px;
+    font-weight:700;
+    padding:12px 20px;
+}
+
+/* NAVIGATION */
+
+.top-nav {
+    position:sticky;
+    top:0;
+    z-index:1050;
+    background:rgba(8,14,32,.95);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
+}
+
+.navbar {
+    padding:14px 0;
+}
+
+.navbar-brand {
+    color:#fff!important;
+    font-weight:900;
+    font-size:17px;
+    letter-spacing:-.5px;
+}
+
+.brand-code {
+    color:var(--accent);
+    margin-right:8px;
+}
+
+.nav-link {
+    color:#aab4cc!important;
+    font-size:12px;
+    font-weight:700;
+    padding:10px 13px!important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color:var(--accent)!important;
+}
+
+.navbar-toggler {
+    border-color:rgba(255,255,255,.2);
+}
+
+.navbar-toggler:focus {
+    box-shadow:none;
+}
+
+.navbar-toggler-icon {
+    filter:invert(1);
+}
+
+/* MAIN */
+
+.portfolio-shell {
+    padding-top:35px;
+    padding-bottom:50px;
+}
+
+/* HERO */
+
+.hero {
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    align-items:center;
+    gap:35px;
+    padding:clamp(25px,5vw,60px);
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-content {
+    max-width:700px;
+    position:relative;
+    z-index:2;
+}
+
+.hello {
+    display:inline-block;
+    color:var(--accent);
+    font-size:12px;
+    font-weight:900;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.hero h1 {
+    font-size:clamp(2.2rem,5vw,4.5rem);
+    font-weight:900;
+    line-height:1.08;
+    letter-spacing:-2px;
+    margin:0;
+}
+
+.hero h1 span {
+    color:var(--accent);
+}
+
+.hero h2 {
+    font-size:clamp(1.1rem,2vw,1.5rem);
+    font-weight:700;
+    margin-top:20px;
+}
+
+.hero-description {
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+    max-width:590px;
+    margin-top:18px;
+}
+
+.hero-actions {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:28px 0;
+}
+
+.hero-status {
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:9px 14px;
+    background:rgba(124,92,255,.1);
+    border:1px solid rgba(124,92,255,.2);
+    border-radius:30px;
+    font-size:11px;
+    color:#d4c7ff;
+}
+
+.status-dot {
+    width:8px;
+    height:8px;
+    background:#43d68b;
+    border-radius:50%;
+    box-shadow:0 0 12px #43d68b;
+}
+
+.stats {
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    margin-top:35px;
+}
+
+.stats div {
+    display:flex;
+    flex-direction:column;
+}
+
+.stats strong {
+    font-size:25px;
+    color:var(--accent);
+    font-weight:900;
+}
+
+.stats span {
+    color:var(--muted);
+    font-size:10px;
+    margin-top:4px;
+}
+
+.hero-art {
+    position:relative;
+    display:grid;
+    place-items:center;
+    min-height:450px;
+}
+
+.hero-art img {
+    width:min(100%,410px);
+    height:440px;
+    object-fit:cover;
+    object-position:center 22%;
+    border-radius:30px;
+    border:5px solid rgba(255,255,255,.08);
+    box-shadow:0 25px 65px rgba(0,0,0,.4);
+    position:relative;
+    z-index:2;
+}
+
+.orb {
+    position:absolute;
+    border-radius:50%;
+    filter:blur(2px);
+}
+
+.orb-one {
+    width:260px;
+    height:260px;
+    background:rgba(124,92,255,.2);
+    top:20px;
+    right:0;
+}
+
+.orb-two {
+    width:180px;
+    height:180px;
+    background:rgba(40,160,255,.12);
+    bottom:0;
+    left:0;
+}
+
+.floating-tag {
+    position:absolute;
+    bottom:10px;
+    left:0;
+    z-index:3;
+    padding:14px 18px;
+    border-radius:12px;
+    background:#111a30;
+    border:1px solid var(--border);
+    font-size:11px;
+    font-weight:800;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.floating-tag i {
+    color:var(--accent);
+    margin-right:8px;
+}
+
+/* GENERAL SECTIONS */
+
+.section-panel {
+    padding:clamp(22px,4vw,40px);
+    margin-top:28px;
+}
+
+.section-title {
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.section-title h2 {
+    margin:0;
+    font-weight:900;
+    font-size:25px;
+}
+
+.section-title small {
+    display:block;
+    color:var(--accent);
+    font-size:10px;
+    font-weight:900;
+    letter-spacing:1.7px;
+    margin-bottom:5px;
+}
+
+.section-icon {
+    width:50px;
+    height:50px;
+    flex-shrink:0;
+    display:grid;
+    place-items:center;
+    border-radius:15px;
+    background:rgba(124,92,255,.15);
+    color:var(--accent);
+    font-size:18px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display:grid;
+    grid-template-columns:260px 1fr;
+    gap:25px;
+    align-items:start;
+}
+
+.about-photo {
+    width:100%;
+    height:340px;
+    object-fit:cover;
+    object-position:center 35%;
+    border-radius:18px;
+    border:3px solid var(--border);
+}
+
+.about-copy h3 {
+    font-size:22px;
+    font-weight:900;
+    margin-bottom:17px;
+}
+
+.about-copy p {
+    font-size:13px;
+    color:var(--muted);
+    line-height:1.9;
+}
+
+.about-facts {
+    grid-column:1/-1;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.about-facts p {
+    display:flex;
+    gap:12px;
+    margin:0;
+    padding:17px;
+    background:rgba(255,255,255,.025);
+    border:1px solid var(--border);
+    border-radius:13px;
+    font-size:11px;
+    color:var(--muted);
+}
+
+.about-facts i {
+    color:var(--accent);
+    margin-top:3px;
+}
+
+.about-facts b {
+    display:block;
+    color:#fff;
+    margin-bottom:6px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.skill {
+    padding:23px 12px;
+    display:flex;
+    flex-direction:column;
+    gap:9px;
+    align-items:center;
+    text-align:center;
+    border-radius:15px;
+    border:1px solid var(--border);
+    background:rgba(255,255,255,.025);
+    transition:.25s;
+}
+
+.skill:hover {
+    transform:translateY(-6px);
+    border-color:var(--accent);
+    background:rgba(124,92,255,.07);
+}
+
+.skill>i {
+    font-size:32px;
+    margin-bottom:5px;
+}
+
+.skill b {
+    font-size:13px;
+}
+
+.skill small {
+    font-size:10px;
+    color:var(--muted);
+}
+
+.html {color:#ff7043}
+.css {color:#42a5f5}
+.js {color:#f5d547}
+.react {color:#61dafb}
+.njs {color:#b5e48c}
+.node {color:#7fc77f}
+.mongo {color:#69c78a}
+.sql {color:#69a9ff}
+
+/* PROJECTS */
+
+.section-title-row {
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.project-filters {
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.filter-btn {
+    border:1px solid var(--border);
+    border-radius:30px;
+    padding:9px 14px;
+    color:#cbd5e1;
+    background:transparent;
+    font-size:10px;
+    font-weight:800;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background:var(--purple);
+    border-color:var(--purple);
+    color:#fff;
+}
+
+.project-col {
+    transition:opacity .25s,transform .25s;
+}
+
+.project-col.hidden-project {
+    display:none!important;
+}
+
+.project-card {
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    overflow:hidden;
+    border-radius:18px;
+    border:1px solid var(--border);
+    background:#111a30;
+    transition:.3s;
+}
+
+.project-card:hover {
+    transform:translateY(-7px);
+    border-color:rgba(167,139,250,.45);
+    box-shadow:0 20px 45px rgba(0,0,0,.3);
+}
+
+.project-image-wrap {
+    position:relative;
+    height:220px;
+    overflow:hidden;
+    background:#18223a;
+}
+
+.project-image-wrap img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:transform .5s;
+}
+
+.project-card:hover .project-image-wrap img {
+    transform:scale(1.08);
+}
+
+.project-image-label {
+    position:absolute;
+    top:14px;
+    left:14px;
+    padding:7px 12px;
+    border-radius:30px;
+    background:var(--purple);
+    color:white;
+    font-size:10px;
+    font-weight:900;
+}
+
+.project-body {
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    padding:20px;
+}
+
+.project-meta {
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    color:var(--accent);
+    font-size:10px;
+    font-weight:900;
+    letter-spacing:1px;
+    margin-bottom:13px;
+}
+
+.project-body h3 {
+    font-size:18px;
+    font-weight:900;
+    margin-bottom:12px;
+}
+
+.project-body p {
+    font-size:12px;
+    line-height:1.85;
+    color:var(--muted);
+    flex-grow:1;
+}
+
+.project-tech {
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin:12px 0 20px;
+}
+
+.project-tech span {
+    font-size:9px;
+    font-weight:800;
+    padding:6px 9px;
+    border-radius:20px;
+    color:#c4b5fd;
+    background:rgba(124,92,255,.12);
+    border:1px solid rgba(124,92,255,.2);
+}
+
+.project-links {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:auto;
+}
+
+.project-links a {
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    text-decoration:none;
+    color:#c4b5fd;
+    font-size:11px;
+    font-weight:900;
+}
+
+.project-links a:hover {
+    color:white;
+}
+
+.projects-empty {
+    padding:40px 15px;
+    text-align:center;
+    color:var(--muted);
+}
+
+/* EXPERIENCE */
+
+.timeline {
+    position:relative;
+    padding-left:25px;
+    border-left:2px solid rgba(124,92,255,.35);
+}
+
+.timeline-item {
+    position:relative;
+    padding:0 0 30px 20px;
+}
+
+.timeline-dot {
+    position:absolute;
+    left:-32px;
+    top:5px;
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    background:var(--purple);
+    box-shadow:0 0 0 5px rgba(124,92,255,.15);
+}
+
+.timeline-main {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:8px 15px;
+}
+
+.timeline-main h3 {
+    font-size:17px;
+    font-weight:900;
+    margin:0;
+}
+
+.timeline-main b {
+    color:var(--accent);
+    font-size:12px;
+}
+
+.timeline-main small {
+    color:var(--muted);
+    font-size:11px;
+}
+
+.timeline-item p {
+    margin-top:12px;
+    font-size:12px;
+    line-height:1.9;
+    color:var(--muted);
+}
+
+/* CONTACT */
+
+.contact {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+}
+
+.contact-copy h2 {
+    font-size:34px;
+    font-weight:900;
+}
+
+.contact-copy>small {
+    color:var(--accent);
+    font-weight:900;
+    letter-spacing:1.5px;
+    font-size:10px;
+}
+
+.contact-copy p {
+    font-size:13px;
+    line-height:1.9;
+    color:var(--muted);
+}
+
+.contact-socials {
+    display:flex;
+    gap:12px;
+    margin-top:20px;
+}
+
+.contact-socials a {
+    width:43px;
+    height:43px;
+    display:grid;
+    place-items:center;
+    border-radius:12px;
+    text-decoration:none;
+    color:#c4b5fd;
+    border:1px solid var(--border);
+    font-size:17px;
+}
+
+.contact-socials a:hover {
+    background:var(--purple);
+    color:#fff;
+}
+
+.contact-form {
+    padding:20px;
+    background:rgba(255,255,255,.02);
+    border:1px solid var(--border);
+    border-radius:16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width:100%;
+    padding:14px 15px;
+    border:1px solid var(--border);
+    background:rgba(255,255,255,.035);
+    border-radius:10px;
+    color:white;
+    font:inherit;
+    font-size:12px;
+    outline:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color:var(--purple);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color:#8994ad;
+}
+
+.contact-form textarea {
+    resize:vertical;
+}
+
+.form-note {
+    font-size:10px;
+    color:var(--muted);
+    margin-top:12px;
+}
+
+/* FOOTER */
+
+.page-footer {
+    border-top:1px solid var(--border);
+    margin-top:30px;
+    padding:27px 0;
+    background:rgba(8,14,32,.8);
+}
+
+.footer-content {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:15px 20px;
+}
+
+.footer-copyright,
+.footer-creator {
+    font-size:11px;
+    color:var(--muted);
+}
+
+.footer-creator strong {
+    color:var(--accent);
+    letter-spacing:1px;
+}
+
+.footer-back-top {
+    text-decoration:none;
+    color:#c4b5fd;
+    font-size:11px;
+    font-weight:800;
+}
+
+.footer-back-top:hover {
+    color:white;
+}
+
+/* SCROLL ANIMATIONS */
+
+.reveal {
+    opacity:0;
+    transform:translateY(25px);
+    transition:opacity .7s ease,transform .7s ease;
+}
+
+.reveal.visible {
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:991px) {
+
+    .hero {
+        grid-template-columns:1fr;
+    }
+
+    .hero-art {
+        min-height:370px;
+    }
+
+    .hero-art img {
+        height:370px;
+    }
+
+    .skills-grid {
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:767px) {
+
+    .about-grid {
+        grid-template-columns:1fr;
+    }
+
+    .about-photo {
+        max-width:320px;
+        height:350px;
+    }
+
+    .about-facts {
+        grid-template-columns:1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .contact {
+        grid-template-columns:1fr;
+    }
+
+    .project-image-wrap {
+        height:210px;
+    }
+
+}
+
+@media(max-width:575px) {
+
+    .portfolio-shell {
+        padding-top:18px;
+    }
+
+    .hero {
+        padding:22px;
+    }
+
+    .hero h1 {
+        letter-spacing:-1px;
+    }
+
+    .hero-art {
+        min-height:320px;
+    }
+
+    .hero-art img {
+        width:100%;
+        max-width:340px;
+        height:320px;
+    }
+
+    .floating-tag {
+        font-size:10px;
+        left:5px;
+    }
+
+    .stats {
+        gap:18px;
+    }
+
+    .stats strong {
+        font-size:20px;
+    }
+
+    .section-panel {
+        padding:20px;
+    }
+
+    .project-image-wrap {
+        height:190px;
+    }
+
+    .section-title-row {
+        gap:15px;
+    }
+
+    .project-filters {
+        width:100%;
+    }
+
+    .filter-btn {
+        padding:8px 11px;
+    }
+
+    .footer-content {
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior:auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="top-nav">
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+<span class="brand-code">&lt;/&gt;</span>
+Motlatsi Motjolopane
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#portfolioNav"
+aria-controls="portfolioNav"
+aria-expanded="false"
+aria-label="Toggle navigation">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="portfolioNav">
+
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+
+<li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+<li class="nav-item ms-lg-2">
+<a class="btn btn-purple btn-sm px-3" href="#contact">
+Let's Talk <i class="fa-regular fa-paper-plane ms-1"></i>
+</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+</header>
+
+<main class="container portfolio-shell">
+
+<!-- HERO -->
+
+<section class="hero panel reveal" id="home">
+
+<div class="hero-content">
+
+<span class="hello">Hello, I'm</span>
+
+<h1>Motlatsi <span>Motjolopane</span></h1>
+
+<h2>Web Developer & Digital Solutions Creator</h2>
+
+<p class="hero-description">
+I design and develop modern, responsive and user-friendly websites,
+eCommerce platforms, business applications and digital solutions.
+My passion is transforming ideas into functional digital experiences
+that solve real-world problems and help businesses grow.
+</p>
+
+<div class="hero-status">
+<span class="status-dot"></span>
+Building digital experiences with purpose
+</div>
+
+<div class="hero-actions">
+
+<a class="btn btn-purple" href="#projects">
+Explore My Projects
+<i class="fa-solid fa-arrow-right ms-2"></i>
+</a>
+
+<a class="btn btn-outline-light"
+href="assets/motlatsi-motjolopane-cv.pdf"
+download>
+<i class="fa-solid fa-download me-2"></i>
+Download CV
+</a>
+
+</div>
+
+<div class="stats">
+
+<div>
+<strong>8+</strong>
+<span>Featured Projects</span>
+</div>
+
+<div>
+<strong>Web</strong>
+<span>Development</span>
+</div>
+
+<div>
+<strong>Digital</strong>
+<span>Solutions</span>
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-art">
+
+<div class="orb orb-one"></div>
+<div class="orb orb-two"></div>
+
+<img
+src="assets/IMG-20261021-WA0017.webp"
+alt="Motlatsi Motjolopane portrait"
+loading="eager"
+fetchpriority="high"
+onerror="this.onerror=null;this.src='https://placehold.co/600x800/111827/ffffff?text=Motlatsi+Motjolopane'">
+
+<div class="floating-tag">
+<i class="fa-solid fa-code"></i>
+Turning ideas into digital products
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about panel section-panel reveal" id="about">
+
+<div class="section-title">
+
+<span class="section-icon">
+<i class="fa-regular fa-user"></i>
+</span>
+
+<div>
+<small>GET TO KNOW ME</small>
+<h2>About Me</h2>
+</div>
+
+</div>
+
+<div class="about-grid">
+
+<img
+class="about-photo"
+src="assets/IMG-20261113-WA0004.jpg"
+alt="Motlatsi Motjolopane"
+loading="lazy"
+onerror="this.onerror=null;this.src='https://placehold.co/500x600/111827/ffffff?text=Motlatsi+Motjolopane'">
+
+<div class="about-copy">
+
+<h3>Building useful things for the digital world.</h3>
+
+<p>
+I'm Motlatsi Motjolopane, a web developer and digital creator
+passionate about transforming ideas into practical, modern
+and user-friendly digital platforms.
+</p>
+
+<p>
+My work includes developing websites, online stores,
+real estate platforms, grocery applications, entertainment
+platforms and healthcare-related digital solutions.
+</p>
+
+<p>
+I enjoy combining creative design, interactive functionality,
+responsive layouts and maintainable code to create useful
+experiences for individuals and businesses.
+</p>
+
+<p>
+Through SPOTLIGHT (KHANARE), I continue exploring new
+ideas and building digital products that address everyday
+business and customer needs.
+</p>
+
+</div>
+
+<div class="about-facts">
+
+<p>
+<i class="fa-solid fa-location-dot"></i>
+<span>
+<b>Based in</b>
+Maseru, Lesotho
+</span>
+</p>
+
+<p>
+<i class="fa-solid fa-code"></i>
+<span>
+<b>Profession</b>
+Web Development & Digital Solutions
+</span>
+</p>
+
+<p>
+<i class="fa-regular fa-heart"></i>
+<span>
+<b>Interests</b>
+Technology, Innovation & Digital Products
+</span>
+</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills panel section-panel reveal" id="skills">
+
+<div class="section-title">
+
+<span class="section-icon">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+</span>
+
+<div>
+<small>WHAT I WORK WITH</small>
+<h2>My Skills</h2>
+</div>
+
+</div>
+
+<div class="skills-grid">
+
+<div class="skill">
+<i class="fa-brands fa-html5 html"></i>
+<b>HTML5</b>
+<small>Semantic markup</small>
+</div>
+
+<div class="skill">
+<i class="fa-brands fa-css3-alt css"></i>
+<b>CSS3</b>
+<small>Responsive styling</small>
+</div>
+
+<div class="skill">
+<i class="fa-brands fa-js js"></i>
+<b>JavaScript</b>
+<small>Interactive applications</small>
+</div>
+
+<div class="skill">
+<i class="fa-brands fa-react react"></i>
+<b>React</b>
+<small>User interfaces</small>
+</div>
+
+<div class="skill">
+<i class="fa-solid fa-n njs"></i>
+<b>Next.js</b>
+<small>Web framework</small>
+</div>
+
+<div class="skill">
+<i class="fa-brands fa-node-js node"></i>
+<b>Node.js</b>
+<small>Backend development</small>
+</div>
+
+<div class="skill">
+<i class="fa-solid fa-leaf mongo"></i>
+<b>MongoDB</b>
+<small>Database</small>
+</div>
+
+<div class="skill">
+<i class="fa-solid fa-database sql"></i>
+<b>MySQL</b>
+<small>SQL database</small>
+</div>
+
+<div class="skill">
+<i class="fa-brands fa-bootstrap" style="color:#a78bfa"></i>
+<b>Bootstrap</b>
+<small>Responsive framework</small>
+</div>
+
+<div class="skill">
+<i class="fa-brands fa-github" style="color:#fff"></i>
+<b>GitHub</b>
+<small>Version control & hosting</small>
+</div>
+
+<div class="skill">
+<i class="fa-solid fa-table" style="color:#69c78a"></i>
+<b>Google Sheets</b>
+<small>Data integration</small>
+</div>
+
+<div class="skill">
+<i class="fa-solid fa-mobile-screen" style="color:#69a9ff"></i>
+<b>Responsive Design</b>
+<small>Mobile-first interfaces</small>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects panel section-panel reveal" id="projects">
+
+<div class="section-title section-title-row">
+
+<div class="d-flex align-items-center gap-3">
+
+<span class="section-icon">
+<i class="fa-solid fa-laptop-code"></i>
+</span>
+
+<div>
+<small>SELECTED WORK</small>
+<h2>Featured Projects</h2>
+</div>
+
+</div>
+
+<div class="project-filters" role="group" aria-label="Filter projects">
+
+<button class="filter-btn active" type="button" data-filter="all">All</button>
+
+<button class="filter-btn" type="button" data-filter="web">Websites</button>
+
+<button class="filter-btn" type="button" data-filter="app">Applications</button>
+
+<button class="filter-btn" type="button" data-filter="ecommerce">eCommerce</button>
+
+<button class="filter-btn" type="button" data-filter="healthcare">Healthcare</button>
+
+<button class="filter-btn" type="button" data-filter="entertainment">Entertainment</button>
+
+</div>
+</div>
+
+<div class="row g-4" id="projectGrid">
+
+<!-- PROJECT 1 -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="web ecommerce">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900&auto=format&fit=crop&q=85"
+alt="Spotlight eCommerce online shopping"
+loading="lazy">
+
+<span class="project-image-label">eCommerce</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>ONLINE SHOPPING</span>
+<span>01</span>
+</div>
+
+<h3>Spotlight eCommerce</h3>
+
+<p>
+A modern online shopping platform featuring product discovery,
+shopping experiences, product collections and a responsive
+storefront designed for customers.
+</p>
+
+<div class="project-tech">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>eCommerce</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlight-ecommerce/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live Website
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+<!-- PROJECT 2 -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="web">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&auto=format&fit=crop&q=85"
+alt="Our Home real estate property"
+loading="lazy">
+
+<span class="project-image-label">Real Estate</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>PROPERTY PLATFORM</span>
+<span>02</span>
+</div>
+
+<h3>Our Home</h3>
+
+<p>
+A real estate website showcasing properties for sale and rent,
+property listings, property details and a platform connecting
+buyers, renters and property professionals.
+</p>
+
+<div class="project-tech">
+<span>Property Listings</span>
+<span>Responsive UI</span>
+<span>Web Design</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlighthousing2/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live Website
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+<!-- PROJECT 3 -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="web ecommerce">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&auto=format&fit=crop&q=85"
+alt="Spotlight fashion retail store"
+loading="lazy">
+
+<span class="project-image-label">Fashion</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>FASHION & RETAIL</span>
+<span>03</span>
+</div>
+
+<h3>Fashion Store</h3>
+
+<p>
+A stylish fashion eCommerce experience for browsing clothing,
+accessories and collections with an elegant shopping interface
+and mobile-friendly design.
+</p>
+
+<div class="project-tech">
+<span>Fashion</span>
+<span>eCommerce</span>
+<span>Responsive Design</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlightfashion-store/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live Website
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+<!-- PROJECT 4 -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="web ecommerce">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900&auto=format&fit=crop&q=85"
+alt="FreshCart grocery store"
+loading="lazy">
+
+<span class="project-image-label">Grocery</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>ONLINE GROCERIES</span>
+<span>04</span>
+</div>
+
+<h3>FreshCart Grocery Store</h3>
+
+<p>
+An online grocery shopping platform featuring fresh produce,
+food products, household essentials, shopping categories
+and convenient digital shopping.
+</p>
+
+<div class="project-tech">
+<span>Grocery</span>
+<span>Shopping Cart</span>
+<span>eCommerce</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlightgrocerystore/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live Website
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+<!-- PROJECT 5 -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="app ecommerce">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&auto=format&fit=crop&q=85"
+alt="FreshCart mobile grocery application"
+loading="lazy">
+
+<span class="project-image-label">Mobile App</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>MOBILE EXPERIENCE</span>
+<span>05</span>
+</div>
+
+<h3>FreshCart Mobile Grocery App</h3>
+
+<p>
+A mobile-first grocery shopping experience designed for
+convenient product browsing, grocery discovery and a
+user-friendly mobile interface.
+</p>
+
+<div class="project-tech">
+<span>Mobile UI</span>
+<span>App Design</span>
+<span>Grocery</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlightfreshcart-mobile-grocery-app/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live App
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+<!-- PROJECT 6 -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="web ecommerce">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900&auto=format&fit=crop&q=85"
+alt="Modern furniture store"
+loading="lazy">
+
+<span class="project-image-label">Furniture</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>HOME & FURNITURE</span>
+<span>06</span>
+</div>
+
+<h3>Modern Furniture Store</h3>
+
+<p>
+A modern furniture shopping website featuring sofas, beds,
+dining furniture, wardrobes, study furniture and home storage
+with product categories and shopping cart functionality.
+</p>
+
+<div class="project-tech">
+<span>Furniture</span>
+<span>Product Catalogue</span>
+<span>eCommerce</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlightmodern-furniture-store2/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live Website
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+<!-- PROJECT 7: SPOTLIGHT MOVIE STREAM -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="web app entertainment">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&auto=format&fit=crop&q=85"
+alt="Spotlight Movie Stream entertainment platform"
+loading="lazy">
+
+<span class="project-image-label">Entertainment</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>MOVIE STREAMING</span>
+<span>07</span>
+</div>
+
+<h3>Spotlight Movie Stream</h3>
+
+<p>
+A digital entertainment platform designed for movie discovery,
+content exploration and an engaging streaming experience.
+The platform brings entertainment content into a modern,
+responsive interface.
+</p>
+
+<div class="project-tech">
+<span>HTML5</span>
+<span>CSS3</span>
+<span>JavaScript</span>
+<span>Entertainment</span>
+<span>Responsive UI</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlightStream2/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live Website
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+<!-- PROJECT 8: WELLCARE PHARMACY -->
+
+<div class="col-md-6 col-lg-4 project-col" data-type="web app ecommerce healthcare">
+
+<article class="project-card">
+
+<div class="project-image-wrap">
+
+<img
+src="https://images.unsplash.com/photo-1576602976047-174e57a47881?w=900&auto=format&fit=crop&q=85"
+alt="WellCare Pharmacy healthcare platform"
+loading="lazy">
+
+<span class="project-image-label">Healthcare</span>
+
+</div>
+
+<div class="project-body">
+
+<div class="project-meta">
+<span>PHARMACY & HEALTHCARE</span>
+<span>08</span>
+</div>
+
+<h3>WellCare Pharmacy</h3>
+
+<p>
+A modern pharmacy and healthcare platform designed to provide
+a convenient digital experience for exploring pharmacy products,
+healthcare information and online shopping.
+</p>
+
+<div class="project-tech">
+<span>HTML5</span>
+<span>CSS3</span>
+<span>JavaScript</span>
+<span>Healthcare</span>
+<span>eCommerce</span>
+</div>
+
+<div class="project-links">
+
+<a href="https://motjolopanetlatsino-alt.github.io/spotlighWellCare_Pharmacy/"
+target="_blank" rel="noopener noreferrer">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+Visit Live Website
+</a>
+
+</div>
+
+</div>
+</article>
+</div>
+
+</div>
+
+<div class="projects-empty d-none" id="projectsEmpty">
+No projects match this filter.
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="experience panel section-panel reveal" id="experience">
+
+<div class="section-title">
+
+<span class="section-icon">
+<i class="fa-solid fa-briefcase"></i>
+</span>
+
+<div>
+<small>MY JOURNEY</small>
+<h2>Work Experience</h2>
+</div>
+
+</div>
+
+<div class="timeline">
+
+<article class="timeline-item">
+
+<span class="timeline-dot"></span>
+
+<div class="timeline-main">
+
+<h3>Web Developer</h3>
+<b>Freelance / Personal Projects</b>
+<small>Present</small>
+
+</div>
+
+<p>
+Developing websites, eCommerce platforms, web applications
+and digital solutions with a focus on responsive design,
+functionality, usability and user experience.
+</p>
+
+</article>
+
+<article class="timeline-item">
+
+<span class="timeline-dot"></span>
+
+<div class="timeline-main">
+
+<h3>Web Development & Digital Projects</h3>
+<b>Independent Projects</b>
+<small>Project Based</small>
+
+</div>
+
+<p>
+Designing, building and improving digital platforms,
+business websites, online stores, entertainment systems
+and application interfaces.
+</p>
+
+</article>
+
+<article class="timeline-item">
+
+<span class="timeline-dot"></span>
+
+<div class="timeline-main">
+
+<h3>SPOTLIGHT (KHANARE)</h3>
+<b>Digital Solutions & Technology</b>
+<small>Ongoing Projects</small>
+
+</div>
+
+<p>
+Exploring digital innovation and creating practical
+technology solutions for businesses, customers
+and everyday digital needs.
+</p>
+
+</article>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact panel section-panel reveal" id="contact">
+
+<div class="contact-copy">
+
+<small>HAVE A PROJECT IN MIND?</small>
+
+<h2>Let's Build Something Great.</h2>
+
+<p>
+Have a website project, business idea, collaboration
+or development opportunity? Get in touch and let's
+turn your ideas into practical digital solutions.
+</p>
+
+<div class="contact-socials">
+
+<a href="https://github.com/motjolopanetlatsino-alt"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="GitHub profile">
+<i class="fa-brands fa-github"></i>
+</a>
+
+</div>
+
+<p class="mt-4">
+<i class="fa-solid fa-location-dot me-2"></i>
+Maseru, Lesotho
+</p>
+
+</div>
+
+<form id="contactForm" class="contact-form">
+
+<div class="row g-3">
+
+<div class="col-sm-6">
+
+<label class="visually-hidden" for="contactName">
+Your name
+</label>
+
+<input
+id="contactName"
+name="name"
+autocomplete="name"
+required
+placeholder="Your Name">
+
+</div>
+
+<div class="col-sm-6">
+
+<label class="visually-hidden" for="contactEmail">
+Your email
+</label>
+
+<input
+id="contactEmail"
+name="email"
+type="email"
+autocomplete="email"
+required
+placeholder="Your Email">
+
+</div>
+
+<div class="col-12">
+
+<label class="visually-hidden" for="contactMessage">
+Your message
+</label>
+
+<textarea
+id="contactMessage"
+name="message"
+rows="5"
+required
+placeholder="Tell me about your project..."></textarea>
+
+</div>
+
+<div class="col-12">
+
+<button class="btn btn-purple" type="submit">
+Send Message
+<i class="fa-solid fa-arrow-right ms-2"></i>
+</button>
+
+<p class="form-note" id="formNote" aria-live="polite">
+Complete the form to prepare your email.
+</p>
+
+</div>
+
+</div>
+
+</form>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="page-footer">
+
+<div class="container footer-content">
+
+<span class="footer-copyright">
+© <span id="year"></span> Motlatsi Motjolopane. All rights reserved.
+</span>
+
+<span class="footer-creator">
+Created by <strong>SPOTLIGHT (KHANARE)</strong>
+</span>
+
+<a class="footer-back-top" href="#home">
+Back to top
+<i class="fa-solid fa-arrow-up"></i>
+</a>
+
+</div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+"use strict";
+
+/* ==========================================
+   PROJECT FILTERING
+========================================== */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-col");
+const projectsEmpty = document.getElementById("projectsEmpty");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const filter = button.dataset.filter;
+
+        filterButtons.forEach(item => {
+            item.classList.toggle("active", item === button);
+        });
+
+        let visibleCount = 0;
+
+        projectCards.forEach(card => {
+
+            const categories = (card.dataset.type || "")
+                .toLowerCase()
+                .split(/\s+/);
+
+            const visible =
+                filter === "all" ||
+                categories.includes(filter);
+
+            card.classList.toggle("hidden-project", !visible);
+
+            if (visible) visibleCount++;
+
+        });
+
+        projectsEmpty.classList.toggle(
+            "d-none",
+            visibleCount > 0
+        );
+
+    });
+
+});
+
+/* ==========================================
+   CONTACT FORM
+========================================== */
+
+/*
+   IMPORTANT:
+   Replace this with your actual email address.
+*/
+
+const PORTFOLIO_EMAIL = "YOUR_EMAIL_ADDRESS";
+
+const contactForm = document.getElementById("contactForm");
+const formNote = document.getElementById("formNote");
+
+contactForm.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const name = document.getElementById("contactName").value.trim();
+    const email = document.getElementById("contactEmail").value.trim();
+    const message = document.getElementById("contactMessage").value.trim();
+
+    if (!name || !email || !message) {
+
+        formNote.textContent = "Please complete all fields.";
+        return;
+
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+
+        formNote.textContent = "Please enter a valid email address.";
+        return;
+
+    }
+
+    if (PORTFOLIO_EMAIL === "YOUR_EMAIL_ADDRESS") {
+
+        formNote.textContent =
+            "Please configure PORTFOLIO_EMAIL in the JavaScript before sending messages.";
+
+        return;
+
+    }
+
+    const subject = encodeURIComponent(
+        "Portfolio Contact - " + name
+    );
+
+    const body = encodeURIComponent(
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n\n" +
+        "Message:\n" + message
+    );
+
+    formNote.textContent = "Opening your email application...";
+
+    window.location.href =
+        "mailto:" + PORTFOLIO_EMAIL +
+        "?subject=" + subject +
+        "&body=" + body;
+
+});
+
+/* ==========================================
+   IMAGE FALLBACK
+========================================== */
+
+document.addEventListener("error", event => {
+
+    const image = event.target;
+
+    if (!(image instanceof HTMLImageElement)) return;
+
+    if (image.dataset.fallbackApplied === "true") return;
+
+    image.dataset.fallbackApplied = "true";
+
+    image.src =
+        "https://placehold.co/900x600/111827/ffffff?text=" +
+        encodeURIComponent(image.alt || "Portfolio Image");
+
+}, true);
+
+/* ==========================================
+   FOOTER YEAR
+========================================== */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+/* ==========================================
+   MOBILE NAVIGATION AUTO CLOSE
+========================================== */
+
+const navigation = document.getElementById("portfolioNav");
+
+navigation.querySelectorAll(".nav-link").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        if (window.innerWidth < 992) {
+
+            const collapse =
+                bootstrap.Collapse.getInstance(navigation);
+
+            if (collapse) collapse.hide();
+
+        }
+
+    });
+
+});
+
+/* ==========================================
+   ACTIVE NAVIGATION
+========================================== */
+
+const navLinks = document.querySelectorAll(".top-nav .nav-link");
+
+navLinks.forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.forEach(item => {
+            item.classList.remove("active");
+        });
+
+        link.classList.add("active");
+
+    });
+
+});
+
+/* ==========================================
+   SCROLL REVEAL ANIMATIONS
+========================================== */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold:0.12
+    });
+
+    revealElements.forEach(element => {
+        revealObserver.observe(element);
+    });
+
+} else {
+
+    revealElements.forEach(element => {
+        element.classList.add("visible");
+    });
+
+}
+
+/* ==========================================
+   ACTIVE NAVIGATION ON SCROLL
+========================================== */
+
+const sections = document.querySelectorAll("main section[id]");
+
+if ("IntersectionObserver" in window) {
+
+    const sectionObserver = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                const currentId = entry.target.id;
+
+                navLinks.forEach(link => {
+
+                    link.classList.toggle(
+                        "active",
+                        link.getAttribute("href") === "#" + currentId
+                    );
+
+                });
+
+            }
+
+        });
+
+    }, {
+        rootMargin:"-25% 0px -65% 0px"
+    });
+
+    sections.forEach(section => {
+        sectionObserver.observe(section);
+    });
+
+}
+
+</script>
+
+</body>
+</html>
